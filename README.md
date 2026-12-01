@@ -20,7 +20,15 @@
     <img src="https://img.shields.io/badge/Public%20Repos-Explore-00BFFF?style=for-the-badge&labelColor=0A1E6E&logo=github" alt="Repositories"/>
   </a>
 </p>
+<br/>
 
+## 🎬 Demo
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/anandd46/anandd46/main/demo.gif" alt="Project Demo" width="600"/>
+</p>
+
+<br/>   
 <br/>
 
 ---
